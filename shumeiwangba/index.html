@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>束美网_时尚搭配与美妆选购指南_品质生活美学平台</title>
+<meta name="description" content="束美网是面向都市人群的美学内容与选购平台，提供时尚搭配、美妆护肤、好物评测与品质生活资讯，帮你找到适合自己的风格与产品。">
+<meta name="keywords" content="束美网,时尚搭配,美妆护肤,好物评测,品质生活,风格指南">
+<meta property="og:title" content="束美网_时尚搭配与美妆选购指南">
+<meta property="og:description" content="束美网聚合时尚搭配、美妆护肤与好物评测内容，提供可信赖的选购参考与风格建议。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.shumeiwang.example/">
+<style>
+:root{
+  --main:#2f6f7b;
+  --main-dark:#1f4f59;
+  --main-light:#8fc4cd;
+  --accent:#c9725b;
+  --accent-soft:#f3ded7;
+  --ink:#1d2a30;
+  --ink-soft:#4d5f66;
+  --line:#dbe6e8;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,89,.10);
+  --shadow-hover:0 14px 36px rgba(31,79,89,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.section{padding:clamp(48px,6vw,88px) 0;}
+.section-head{max-width:760px;margin-bottom:2.2em;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.6em;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--main-dark);}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,250,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;color:var(--main-dark);letter-spacing:.04em;}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--main),var(--main-light));
+  color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--main-dark);
+  align-items:center;justify-content:center;font-size:1.3rem;
+}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--main-dark);}
+.main-nav a.active{color:var(--main-dark);font-weight:700;background:#e6f2f4;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f4f59 0%,#2f6f7b 48%,#4b939f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:680px;max-height:680px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);border-radius:50%;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(52px,8vw,96px) 0;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin-bottom:.45em;}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#dcecef;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;color:#eaf6f8;
+}
+.hero-cta{margin-top:1.9rem;display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;
+  padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-primary{background:#fff;color:var(--main-dark);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.2);
+}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);}
+.hero-stats span{font-size:.82rem;color:#cfe4e8;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-top:-1px;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--main-light);color:var(--main-dark);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#f0f6f7;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;}
+.search-box input{
+  border:0;background:transparent;font-size:.92rem;outline:none;width:clamp(120px,22vw,200px);color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--main);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--main-dark);}
+.filter-note{font-size:.86rem;color:var(--ink-soft);}
+
+/* Cards */
+.grid{display:grid;gap:clamp(16px,2vw,26px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e3eef0;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(31,79,89,.88);color:#fff;
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.65rem;flex:1;}
+.card-body h3{font-size:1.08rem;color:var(--main-dark);margin:0;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7b8d93;}
+.card-actions{display:flex;gap:.5rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--main-light);color:var(--main-dark);}
+.icon-btn.liked{background:#fdeae6;border-color:#e8a796;color:var(--accent);font-weight:700;}
+.icon-btn.saved{background:#e6f2f4;border-color:var(--main-light);color:var(--main-dark);font-weight:700;}
+.empty-tip{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+.empty-tip.show{display:block;}
+
+/* Story / feature */
+.feature-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);}
+.feature-list{margin-top:1.4rem;display:grid;gap:1rem;}
+.feature-item{
+  display:flex;gap:.9rem;padding:.95rem 1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;
+}
+.feature-item .num{
+  flex:0 0 auto;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.9rem;
+}
+.feature-item h3{font-size:1rem;margin:0 0 .2em;}
+.feature-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Editorial list */
+.edit-list{display:grid;gap:1.1rem;}
+.edit-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;transition:transform .22s,box-shadow .22s;
+}
+.edit-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.edit-item img{border-radius:10px;width:120px;height:86px;object-fit:cover;}
+.edit-item h3{font-size:1.02rem;margin:0 0 .25em;color:var(--main-dark);}
+.edit-item p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.edit-item time{display:block;font-size:.78rem;color:#8a9ba1;margin-top:.35rem;}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+
+/* Newsletter */
+.newsletter{
+  background:linear-gradient(135deg,#1f4f59,#357a86);
+  color:#fff;border-radius:22px;padding:clamp(28px,4vw,52px);
+  display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(20px,3vw,40px);align-items:center;
+}
+.newsletter h2{color:#fff;margin-bottom:.4em;font-size:clamp(1.35rem,2.4vw,1.9rem);}
+.newsletter p{color:#d5e8eb;margin:0;}
+.news-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.news-form input{
+  flex:1 1 200px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:11px;padding:.72rem 1rem;font-size:.95rem;outline:none;
+}
+.news-form input::placeholder{color:#c8dfe3;}
+.news-form button{
+  border:0;background:var(--accent);color:#fff;border-radius:11px;padding:.72rem 1.4rem;
+  font-weight:700;cursor:pointer;transition:background .2s,transform .2s;
+}
+.news-form button:hover{background:#b5604a;transform:translateY(-2px);}
+.news-ok{display:none;font-size:.86rem;color:#ffe1d8;margin-top:.7rem;}
+.news-ok.show{display:block;}
+
+/* Footer */
+.site-footer{background:#173c44;color:#c7dcdf;padding:clamp(40px,5vw,64px) 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,44px);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+.site-footer p{font-size:.9rem;color:#a9c5c9;margin:0 0 .8em;}
+.site-footer a{font-size:.9rem;color:#bcd6d9;display:inline-block;padding:.18rem 0;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb0b5;
+}
+
+/* Bookmark / like */
+.bookmark-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;}
+.bookmark-list span{
+  background:#e6f2f4;color:var(--main-dark);font-size:.82rem;padding:.25rem .7rem;
+  border-radius:999px;border:1px solid var(--main-light);
+}
+
+/* Toast & Back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;text-align:left;}
+  .hero-visual{order:-1;max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature-wrap{grid-template-columns:1fr;}
+  .newsletter{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .main-nav a{font-size:.9rem;padding:.45rem .65rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:4vw;right:4vw;top:100%;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-hover);display:none;padding:.7rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .main-nav a{display:block;padding:.7rem .9rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .edit-item{grid-template-columns:1fr;}
+  .edit-item img{width:100%;height:150px;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box{width:100%;}
+  .search-box input{width:100%;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-meta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="束美网首页">
+      <span class="logo-mark" aria-hidden="true">束</span>
+      <span>束美网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#topics">精选话题</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#journal">美学观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">束美网 · 美学与选购</span>
+        <h1 id="heroTitle">束美网：把日常穿搭与美妆选购变得更清晰</h1>
+        <p class="lead">束美网关注都市人真实的生活节奏，围绕时尚搭配、美妆护肤与好物选购，整理可执行的方法、可信的对比与经过筛选的产品建议，让每一次购买都更有把握。</p>
+        <div class="hero-tags">
+          <span>时尚搭配</span>
+          <span>美妆护肤</span>
+          <span>好物评测</span>
+          <span>品质生活</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">浏览精选话题</a>
+          <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>已整理好物条目</span></div>
+          <div><strong>36</strong><span>风格与肤质分类</span></div>
+          <div><strong>每周 3 期</strong><span>内容更新节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" width="900" height="640" loading="eager" alt="束美网时尚搭配栏目展示的都市风格穿搭与配饰组合">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Topics</span>
+        <h2 id="topicsTitle">束美网精选话题</h2>
+        <p>围绕真实生活场景，我们按主题整理搭配方案与产品思路。你可以用标签筛选，或直接输入关键词查找感兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="chips" id="chips" aria-label="话题标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="style">时尚搭配</button>
+          <button class="chip" data-cat="beauty">美妆护肤</button>
+          <button class="chip" data-cat="home">居家生活</button>
+          <button class="chip" data-cat="gear">好物装备</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索话题，如 通勤 或 护肤" aria-label="搜索话题">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部话题，共 6 条精选内容。</p>
+
+      <div class="grid grid-3" id="cardGrid" style="margin-top:1.6rem;">
+        <article class="card" data-cat="style" data-title="通勤穿搭法则：三件基础单品搭出九种可能">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="通勤穿搭主题展示的衬衫与西装外套叠穿效果">
+            <span class="badge">时尚搭配</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤穿搭法则：三件基础单品搭出九种可能</h3>
+            <p>用衬衫、针织开衫与直筒裤三件单品做骨架，再按一周工作强度切换配饰与鞋履，通勤衣橱可以轻量又稳定。</p>
+            <div class="card-meta">
+              <span>条目编号 S-101</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">128</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="beauty" data-title="换季护肤清单：温和清洁与屏障修护的搭配思路">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="美妆护肤栏目展示的洁面与保湿产品陈列">
+            <span class="badge">美妆护肤</span>
+          </div>
+          <div class="card-body">
+            <h3>换季护肤清单：温和清洁与屏障修护的搭配思路</h3>
+            <p>当气温与湿度同时变化，护肤重心从叠加功效转向稳定屏障。束美网整理了清洁、保湿与防晒的简化顺序。</p>
+            <div class="card-meta">
+              <span>条目编号 B-207</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">96</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-title="出差化妆包整理术：七件随身好物够用两周">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="好物装备栏目展示的便携化妆包与随身护理用品">
+            <span class="badge">好物装备</span>
+          </div>
+          <div class="card-body">
+            <h3>出差化妆包整理术：七件随身好物够用两周</h3>
+            <p>把体积、功能与补妆频率放在一起考虑，行李重量立刻下降。清单覆盖清洁、保湿、底妆与应急修护四类。</p>
+            <div class="card-meta">
+              <span>条目编号 G-318</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">74</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-title="居家衣橱收纳：按使用频率重新划分区域">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="居家生活栏目展示的衣橱分区收纳与挂放效果">
+            <span class="badge">居家生活</span>
+          </div>
+          <div class="card-body">
+            <h3>居家衣橱收纳：按使用频率重新划分区域</h3>
+            <p>不追求极简数量，而是让常用的衣服出现在顺手位置。束美网给出挂、叠、抽屉三类空间的重新分配方案。</p>
+            <div class="card-meta">
+              <span>条目编号 H-140</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">63</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="style" data-title="低饱和配色入门：用三色原则控制整体观感">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="时尚搭配栏目展示的低饱和配色服装与配饰组合">
+            <span class="badge">时尚搭配</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和配色入门：用三色原则控制整体观感</h3>
+            <p>全身色彩控制在三种以内，再用材质差异制造层次。这个原则对日常通勤与周末出行同样适用。</p>
+            <div class="card-meta">
+              <span>条目编号 S-118</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">112</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="beauty" data-title="底妆持久度对比：不同肤质的选择逻辑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=70" width="600" height="375" loading="lazy" alt="美妆护肤栏目展示的粉底液与上妆工具特写">
+            <span class="badge">美妆护肤</span>
+          </div>
+          <div class="card-body">
+            <h3>底妆持久度对比：不同肤质的选择逻辑</h3>
+            <p>持妆并不是越厚越好，而是要让产品与肤质、环境相匹配。文章梳理干性、混合性与油性肤质的挑选侧重。</p>
+            <div class="card-meta">
+              <span>条目编号 B-226</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇话题">♥ <span class="like-count">88</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的话题，试试更换标签或缩短搜索词。</div>
+
+      <div class="bookmark-list" id="bookmarkList" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:#eef5f6;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2 id="guideTitle">束美网选购指南：先判断需求，再比较价格</h2>
+        <p>面对同一品类的大量选择，清晰的需求描述比参数堆砌更有用。以下四个步骤帮助你在下单前完成自查。</p>
+      </div>
+      <div class="feature-wrap">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=70" width="900" height="620" loading="lazy" alt="束美网选购指南配图，展示腕表与配饰的细节质感">
+        </div>
+        <div>
+          <h3 style="color:var(--main-dark);font-size:1.3rem;">选购的四个自查步骤</h3>
+          <p style="color:var(--ink-soft);">束美网在整理商品信息时，会把使用场景、材质特性与维护成本放在同等位置。很多遗憾的购买，往往不是买错了品牌，而是买错了使用方式。</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="num">01</span>
+              <div>
+                <h3>写下使用场景</h3>
+                <p>通勤、旅行、运动还是正式场合，场景决定了对重量、容量与外观的容忍度。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="num">02</span>
+              <div>
+                <h3>确认材质与护理</h3>
+                <p>天然纤维、合成纤维与金属涂层的护理成本差别明显，先了解再决定是否愿意维护。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="num">03</span>
+              <div>
+                <h3>比较同类三项核心参数</h3>
+                <p>只保留真正影响体验的三项指标，避免被包装与营销词汇分散注意力。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="num">04</span>
+              <div>
+                <h3>留出更换与退换空间</h3>
+                <p>优先选择支持试穿或退换的渠道，降低线上选购的不确定性。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">束美网美学观察</h2>
+        <p>记录生活中的细节变化：从面料选择到护肤节奏，从通勤包容量到居家照明，这些都是构成品质感的真实部分。</p>
+      </div>
+
+      <div class="edit-list">
+        <article class="edit-item">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=300&q=70" width="300" height="215" loading="lazy" alt="束美网美学观察配图，展示服装悬挂与面料细节">
+          <div>
+            <h3>面料选择：为什么同一个版型会有完全不同的穿着感</h3>
+            <p>克重、纱支与织法决定了服装的悬垂与挺括程度。束美网建议在试穿时重点观察肩线与下摆的走向，而不是只看颜色。</p>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          </div>
+        </article>
+        <article class="edit-item">
+          <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=300&q=70" width="300" height="215" loading="lazy" alt="束美网美学观察配图，展示护肤精华滴管与玻璃瓶">
+          <div>
+            <h3>成分阅读入门：功效宣称之外，先看配方结构</h3>
+            <p>同一种活性成分在不同配方中的稳定性与刺激性并不相同。理解基础结构，有助于判断一款产品是否适合自己的皮肤状态。</p>
+            <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          </div>
+        </article>
+        <article class="edit-item">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=300&q=70" width="300" height="215" loading="lazy" alt="束美网美学观察配图，展示居家照明与收纳空间">
+          <div>
+            <h3>居家空间的秩序感：灯光、收纳与日常动线</h3>
+            <p>把衣物、护肤与随身物品按使用频率归位，可以显著减少早晨的决策负担，这也是品质生活最容易被忽略的部分。</p>
+            <time datetime="2026-11-14">2026 年 11 月 14 日</time>
+          </div>
+        </article>
+        <article class="edit-item">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=300&q=70" width="300" height="215" loading="lazy" alt="束美网美学观察配图，展示街拍风格中的人物配色穿搭">
+          <div>
+            <h3>风格不是标签：如何建立属于自己的搭配参考系</h3>
+            <p>与其追逐单一风格名词，不如记录自己反复想穿的组合。束美网整理了建立个人参考系的三类记录方法。</p>
+            <time datetime="2026-11-07">2026 年 11 月 7 日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#eef5f6;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于束美网的常见问答</h2>
+        <p>整理读者最常提出的问题，帮助你更快了解束美网的内容范围与使用方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>束美网主要提供哪些类型的内容？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>束美网以时尚搭配、美妆护肤、好物评测与居家生活为主要方向，内容以选购建议、方法整理和趋势观察为主，强调可执行性，而不是单纯罗列产品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何用束美网的内容辅助选购？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以先在精选话题中按标签筛选，找到与自身场景匹配的条目，再结合选购指南中的四步自查，把使用场景、材质护理与核心参数放在一起比较，减少冲动购买。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>束美网的内容多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>束美网保持每周三期的更新节奏，分别安排搭配方法、护肤产品与生活好物三个方向，并会定期回顾旧条目，补充新的对比数据与使用反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何收藏并持续关注感兴趣的话题？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>点击话题卡片上的收藏按钮即可标记，页面会在精选话题区域下方显示你的收藏清单；订阅更新后，每期内容推送也会按你的兴趣方向进行归类。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2 id="subTitle">订阅束美网更新</h2>
+          <p>留下邮箱，每周接收一次精选搭配、护肤节奏与好物清单，内容精简，不打扰日常阅读。</p>
+        </div>
+        <div>
+          <form class="news-form" id="newsForm" novalidate>
+            <input type="email" id="newsEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="news-ok" id="newsOk" aria-live="polite">订阅成功，感谢关注束美网。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>束美网</h3>
+        <p>束美网是一个关注日常美学的资讯与选购平台，以时尚搭配、美妆护肤和品质生活为核心，持续整理可参考的选购思路与趋势观察。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#topics">精选话题</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#journal">美学观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#topics">时尚搭配</a></li>
+          <li><a href="#topics">美妆护肤</a></li>
+          <li><a href="#topics">好物评测</a></li>
+          <li><a href="#topics">居家生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>内容合作与建议反馈</p>
+        <p>hello@shumeiwang.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 束美网 版权所有</span>
+      <span>专注时尚搭配与美妆选购的品质生活平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"束美网",
+  "url":"https://www.shumeiwang.example/",
+  "description":"束美网是面向都市人群的美学内容与选购平台，提供时尚搭配、美妆护肤、好物评测与品质生活资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"束美网",
+    "url":"https://www.shumeiwang.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"束美网主要提供哪些类型的内容？","acceptedAnswer":{"@type":"Answer","text":"束美网以时尚搭配、美妆护肤、好物评测与居家生活为主要方向，内容以选购建议、方法整理和趋势观察为主。"}},
+    {"@type":"Question","name":"如何用束美网的内容辅助选购？","acceptedAnswer":{"@type":"Answer","text":"可在精选话题中按标签筛选，再结合选购指南中的四步自查比较使用场景、材质护理与核心参数。"}},
+    {"@type":"Question","name":"束美网的内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"束美网保持每周三期的更新节奏，并定期回顾旧条目补充对比数据。"}},
+    {"@type":"Question","name":"如何收藏并持续关注感兴趣的话题？","acceptedAnswer":{"@type":"Answer","text":"点击话题卡片上的收藏按钮即可标记，收藏清单会显示在精选话题区域下方。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* nav active highlight on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* card filtering */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var kwOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    var label = currentCat === 'all' ? '全部话题' : (currentCat === 'style' ? '时尚搭配' : currentCat === 'beauty' ? '美妆护肤' : currentCat === 'home' ? '居家生活' : '好物装备');
+    filterNote.textContent = kw
+      ? '搜索“' + searchInput.value.trim() + '”后，在' + label + '中显示 ' + visible + ' 条结果。'
+      : '当前显示' + label + '，共 ' + visible + ' 条精选内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* like & save */
+  var bookmarkList = document.getElementById('bookmarkList');
+  function renderBookmarks(){
+    var saved = Array.prototype.slice.call(document.querySelectorAll('.save-btn.saved'));
+    bookmarkList.innerHTML = '';
+    if(saved.length === 0){
+      bookmarkList.innerHTML = '';
+      return;
+    }
+    var tip = document.createElement('span');
+    tip.style.background = 'transparent';
+    tip.style.border = 'none';
+    tip.style.color = '#4d5f66';
+    tip.style.padding = '0';
+    tip.textContent = '已收藏 ' + saved.length + ' 条：';
+    bookmarkList.appendChild(tip);
+    saved.forEach(function(btn){
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      var span = document.createElement('span');
+      span.textContent = title;
+      bookmarkList.appendChild(span);
+    });
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      renderBookmarks();
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* newsletter */
+  var newsForm = document.getElementById('newsForm');
+  var newsEmail = document.getElementById('newsEmail');
+  var newsOk = document.getElementById('newsOk');
+  newsForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = newsEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      newsEmail.focus();
+      return;
+    }
+    newsOk.classList.add('show');
+    newsEmail.value = '';
+    showToast('订阅成功，欢迎关注束美网');
+  });
+})();
+</script>
+</body>
+</html>
